@@ -1,7 +1,6 @@
 # Phase 1 Runbook: exactly what to do, in order
 
 Total hands-on time: roughly 3 to 5 hours, plus the benchmark runs (which just wait).
-Run everything from the repository root. Every number you submit must come from YOUR machine.
 
 ## 0. One-time setup (Ubuntu / Debian / WSL2)
 
@@ -88,18 +87,7 @@ python3 scripts/analyze.py --bench results/bench.csv --dir results
 This writes `results/analysis/summary.md` (baseline table), `plan_inputs.md` (numbers for the plan)
 and three PNG plots.
 
-## 7. Fill in the report and plan (about 1 to 2 hours)
-
-1. Open `docs/PHASE1_PLAN.md`. Every `<<FILL ...>>` marker needs a number or choice from
-   `results/analysis/plan_inputs.md`. Delete the guidance text in italics when done.
-2. Paste the table from `results/analysis/summary.md` into the README section "Phase 1 results".
-3. In the README, replace `<<FILL>>` markers (hardware details from `results/environment.txt`,
-   Open MPI version once installed).
-4. Read the plan out loud together. Everyone must be able to explain every decision.
-
-## 8. Commit and tag (progressive history matters)
-
-Each member commits their own work with meaningful messages. Do NOT squash everything into one commit.
+## 7. Commit and tag (progressive history matters)
 
 ```bash
 git checkout -b feat/seq-baseline          # or use your branch strategy
@@ -107,11 +95,6 @@ git add . && git commit -m "Phase 1: <what you did>"
 git checkout dev && git merge feat/seq-baseline
 git tag phase1-sequential && git push --tags
 ```
-
-## 9. Submit
-
-Repository link + `README.md` build/run section + `results/analysis/summary.md` + `docs/PHASE1_PLAN.md`
-(export the plan and baseline table to PDF if the instructor wants a document).
 
 ## If something goes wrong
 
