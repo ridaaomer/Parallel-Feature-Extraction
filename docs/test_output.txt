@@ -1,0 +1,11 @@
+PASS: empty file gives no features
+PASS: 1-byte file gives exactly one feature
+PASS: AAAB: 6 distinct features, total count 9 (matches hand calculation)
+PASS: '??' tokens dropped (15 bytes)
+PASS: two runs give identical checksum (ba1cf619ab6ff75e)
+PASS: feature matrix files are byte-identical
+byte check (exact): 30/30 files match
+PASS: Python reference matches C++ (byte n-grams)
+opcode check (exact): 30/30 files match
+PASS: Python reference matches C++ (opcode n-grams)
+ALL TESTS PASSED
